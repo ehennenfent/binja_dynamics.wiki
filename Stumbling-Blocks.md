@@ -3,7 +3,7 @@ This page makes note of [issues](https://github.com/ehennenfent/binja_dynamics/i
 ## Debugger Support
 binja_dynamics relies on binjatron, which only supports GDB and LLDB at the moment. See [binjatron's readme](https://github.com/snare/binjatron#caveats) for more details. [At least one issue](https://github.com/ehennenfent/binja_dynamics/issues/2) is currently present with LLDB, so GDB is the default debugger used. 
 
-### Problematic binaries
+#### Problematic binaries
 * Binaries that have been stripped (`man strip`) cause LLDB to segfault, while they cause GDB to return somewhat malformed backtraces
 * Binaries that execute another program (such as a shell) get stopped in LLDB due to its lack of an equivalent to GDB's follow-fork-mode. Such binaries will sometimes crash in GDB, as it will try to set a breakpoint in the child process and fail. Even with breakpoints removed, GDB still fails to bind the child process to the pseudoterminal properly. The issues with GDB are an active area of development, so they may be fixed in the near future. 
 

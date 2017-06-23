@@ -6,4 +6,5 @@ This wiki will track planned features, development history, and usage instructio
 ## Contents
 * [Planned Features](https://github.com/ehennenfent/binja_dynamics/wiki/Planned-Features)
 * [Tutorial](https://github.com/ehennenfent/binja_dynamics/wiki/Tutorial)
+* [Stumbling Blocks](https://github.com/ehennenfent/binja_dynamics/wiki/Stumbling-Blocks)
 

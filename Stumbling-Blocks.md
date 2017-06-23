@@ -1,0 +1,1 @@
+This page makes note of [issues](https://github.com/ehennenfent/binja_dynamics/issues) that may be cause issues for beginning users.

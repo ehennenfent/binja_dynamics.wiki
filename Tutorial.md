@@ -1,1 +1,0 @@
-This page is intended to show off all the features of the Dynamic Analysis Tools.
